@@ -145,7 +145,7 @@ p { margin: 0 0 14px; color: var(--gray); }
   margin-bottom: 18px;
 }
 .quote-nav { display: flex; justify-content: space-between; margin-top: 24px; }
-#quote-send-sms, .quote-step[data-step="5"] .btn-outline { margin-right: 10px; margin-bottom: 10px; }
+#quote-send-sms { margin-right: 10px; margin-bottom: 10px; }
 
 /* Services */
 .services { padding: 56px 0; }
